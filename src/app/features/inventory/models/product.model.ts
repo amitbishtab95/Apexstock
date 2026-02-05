@@ -5,5 +5,5 @@ export interface Product {
   price: number;
   stockQuantity: number;
   category: string;
-  lastUpdated: Date;
+  lastUpdated: Date | string;
 }

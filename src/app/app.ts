@@ -1,6 +1,6 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, inject, OnInit } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
+import { InventoryStore } from './features/inventory/store/inventory.store';
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet],
@@ -9,4 +9,10 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('Apexstock');
+  readonly store = inject(InventoryStore);
+
+  ngOnInit(){
+    // This triggers the entire pipe: Loading -> Fetching -> Updating State
+    this.store.loadAll();
+  }
 }

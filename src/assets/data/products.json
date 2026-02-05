@@ -1,0 +1,29 @@
+[
+    {
+      "id": "1",
+      "name": "ThinkPad X1 Carbon",
+      "sku": "TP-X1-2026",
+      "price": 1800.00,
+      "stockQuantity": 15,
+      "category": "Laptops",
+      "lastUpdated": "2026-02-01T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "UltraWide Monitor 34\"",
+      "sku": "LG-UW-34",
+      "price": 650.50,
+      "stockQuantity": 8,
+      "category": "Monitors",
+      "lastUpdated": "2026-02-01T11:30:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Mechanical Keyboard",
+      "sku": "KEY-RGB-01",
+      "price": 120.00,
+      "stockQuantity": 0,
+      "category": "Peripherals",
+      "lastUpdated": "2026-01-28T09:15:00Z"
+    }
+  ]
